@@ -1,1 +1,28 @@
-# EC0346-A2-FA24-BED-096
+# ECO346 Assignment 2 — Comparative Development & Growth Analysis (`PAN`)
+
+- **Course:** ECO346 (Section B)
+- **Student ID:** `FA24-BED-096`
+- **Focus Country:** Panama (`PAN`)
+- **Comparison Group:** Poland (`POL`), Jordan (`JOR`), Ireland (`IRL`), Republic of the Congo (`COG`), Pakistan (`PAK`)
+
+---
+
+## 1. Repository Structure
+
+```text
+ECO346-A2-FA24-BED-096/
+├── README.md
+├── code/
+│   ├── 01_indices_ranks.py       # I1, I2, I3 computation & rank shifts
+│   ├── 02_correlations_fig2b.py  # Spearman correlations & Figure 2b
+│   ├── 03_growth_trends.py       # 1950–2022 growth, base 1971 index, MA vs. HP
+│   └── 04_convergence.py         # Sigma dispersion (1950 vs. 2022) & event time
+├── data/                         # Source datasets / intermediate tables
+└── figures/
+    ├── fig1.svg
+    ├── fig2a.svg
+    ├── fig2b.svg
+    ├── fig3.svg
+    ├── fig4a.svg
+    ├── fig4b.svg
+    └── fig4c.svg
