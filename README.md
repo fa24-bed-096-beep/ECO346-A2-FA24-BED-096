@@ -21,6 +21,20 @@ ECO346-A2-FA24-BED-096/
 └── figures/
     ├── fig1.svg
     ├── fig2a.svg
+
+Summary of Key Results & Figures
+
+1. Composite Development Indices (fig1_ranks_slopegraph.svg)
+
+Panama (PAN) World Ranks (1 = highest):
+
+I1 (Arithmetic Mean): 69
+
+I2 (Geometric Mean): 68
+
+I3 (Including Female Labor Force Participation): 66
+
+Key Insight: Across the six assigned countries, switching from an arithmetic to a geometric aggregation formula produces a mean absolute rank shift of 1.67 places, whereas adding female labor force participation (lfp_female) produces a larger mean shift of 5.17 places (notably lowering PAK by 12 ranks and JOR by 10 ranks while lifting COG by 5 ranks).
     ├── fig2b.svg
     ├── fig3.svg
     ├── fig4a.svg
