@@ -8,24 +8,7 @@
 
 ---
 
-## Repository Structure
 
-```text
-ECO346-A2-FA24-BED-096/
-├── README.md
-├── code/
-│   └── ...                        # Analysis and figure generation scripts
-└── figures/
-    ├── fig1_ranks_slopegraph.svg
-    ├── fig2a_spearman_heatmap.svg
-    ├── fig2b_country_profiles.svg
-    ├── fig3_pan_four_views.svg
-    ├── fig4a_all141_log_gdppc.svg
-    ├── fig4b_event_time_doubling.svg
-    └── fig4c_sigma_convergence.svg
-```
-
----
 
 ## Summary of Key Results & Figures
 
