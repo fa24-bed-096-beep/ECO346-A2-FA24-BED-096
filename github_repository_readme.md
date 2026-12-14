@@ -77,9 +77,4 @@ ECO346-A2-FA24-BED-096/
 
 ![Figure 4c: Sigma Convergence Across the Six Countries](figures/fig4c_sigma_convergence.svg)
 
----
 
-## How to Reproduce
-
-1. Ensure Python (with `pandas`, `numpy`, `scipy`, `statsmodels`, and `matplotlib`/`seaborn`) or R is installed.
-2. Run the script inside the `code/` directory from the repository root to regenerate all seven `.svg` figures into `figures/`.
